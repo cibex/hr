@@ -314,7 +314,7 @@ class HrEmployeeCalendar(models.Model):
                     [
                         "|",
                         ("date_start", "<=", record.date_end),
-                        ("date_start", "=", False),
+                        "&", ("date_start", "=", False), ("date_end", "!=", False),
                     ]
                 )
             if record.date_start:
@@ -322,7 +322,7 @@ class HrEmployeeCalendar(models.Model):
                     [
                         "|",
                         ("date_end", ">=", record.date_start),
-                        ("date_end", "=", False),
+                        "&", ("date_end", "=", False), ("date_start", "!=", False),
                     ]
                 )
             if self.search_count(list(domain)):
