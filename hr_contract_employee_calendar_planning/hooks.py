@@ -1,6 +1,7 @@
 import logging
 
 from odoo.fields import Command
+from odoo.exceptions import UserError
 
 _logger = logging.getLogger(__name__)
 
@@ -67,7 +68,10 @@ def post_init_hook(env):
                     )
                 )
 
-        employee.calendar_ids = version_calendar_lines
+        try:
+            employee.calendar_ids = version_calendar_lines
+        except UserError:
+            pass
 
         # set correct calendar in current version
         # Prevent the resource calendar of leaves to be updated by a write
