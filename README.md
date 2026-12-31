@@ -1,4 +1,7 @@
 
+[![Support the OCA](https://odoo-community.org/readme-banner-image)](https://odoo-community.org/get-involved?utm_source=repo-readme)
+
+# hr
 [![Runboat](https://img.shields.io/badge/runboat-Try%20me-875A7B.png)](https://runboat.odoo-community.org/builds?repo=OCA/hr&target_branch=18.0)
 [![Pre-commit Status](https://github.com/OCA/hr/actions/workflows/pre-commit.yml/badge.svg?branch=18.0)](https://github.com/OCA/hr/actions/workflows/pre-commit.yml?query=branch%3A18.0)
 [![Build Status](https://github.com/OCA/hr/actions/workflows/test.yml/badge.svg?branch=18.0)](https://github.com/OCA/hr/actions/workflows/test.yml?query=branch%3A18.0)
@@ -6,8 +9,6 @@
 [![Translation Status](https://translation.odoo-community.org/widgets/hr-18-0/-/svg-badge.svg)](https://translation.odoo-community.org/engage/hr-18-0/?utm_source=widget)
 
 <!-- /!\ do not modify above this line -->
-
-# hr
 
 hr
 
@@ -26,6 +27,7 @@ addon | version | maintainers | summary
 [hr_collective_agreement_partner](hr_collective_agreement_partner/) | 18.0.1.0.1 |  | Partner integration for collective agreements
 [hr_contract_document](hr_contract_document/) | 18.0.1.0.1 |  | Documents attached to the contract
 [hr_contract_employee_calendar_planning](hr_contract_employee_calendar_planning/) | 18.0.1.0.2 |  | Hr Contract Employee Calendar Planning
+[hr_contract_rate](hr_contract_rate/) | 18.0.1.0.0 | <a href='https://github.com/nimarosa'><img src='https://github.com/nimarosa.png' width='32' height='32' style='border-radius:50%;' alt='nimarosa'/></a> | Employee's contract rate and period
 [hr_contract_reference](hr_contract_reference/) | 18.0.1.0.0 |  | HR Contract Reference
 [hr_contract_renew](hr_contract_renew/) | 18.0.1.0.0 |  | Generate a new contract using an existing contract as a base
 [hr_course](hr_course/) | 18.0.1.0.1 |  | This module allows your to manage employee's training courses
